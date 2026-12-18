@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👨‍💻 About Me<br><br>- 🎓 Computer Engineering student<br>- 💡 Interested in AI, Full-Stack Development, and Software Engineering<br>- 🌱 Currently learning React and modern web development<br>- 🚀 Love building projects that solve real-world problems<br>- 📚 Always exploring new technologies and improving my coding skills
+## 👨‍💻 About Me<br><br>- 🎓 Computer Engineering student<br>- 💡 Interested in AI, Full-Stack Development, and Software Engineering<br>- 🌱 Currently learning React and modern web and app development<br>- 🚀 Love building projects that solve real-world problems<br>- 📚 Always exploring new technologies and improving my coding skills
 
 
 ## 🌐 Socials:
